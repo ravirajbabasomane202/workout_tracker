@@ -1,0 +1,62 @@
+name: workout_tracker
+description: Offline dumbbell workout tracker
+publish_to: none
+environment:
+  sdk: ^3.0.0
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+  camera: ^0.11.0
+  google_mlkit_pose_detection: ^0.13.0
+  flutter_tts: ^4.2.0
+  wakelock_plus: ^1.2.8
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/OFL.txt
+    - assets/anim/bent_over_row/
+    - assets/anim/biceps_curl/
+    - assets/anim/bird_dog/
+    - assets/anim/bulgarian_split_squat/
+    - assets/anim/calf_raises/
+    - assets/anim/dumbbell_squat/
+    - assets/anim/floor_fly/
+    - assets/anim/floor_press/
+    - assets/anim/goblet_squat/
+    - assets/anim/hammer_curl/
+    - assets/anim/lateral_raise/
+    - assets/anim/lying_leg_raises/
+    - assets/anim/overhead_triceps/
+    - assets/anim/plank/
+    - assets/anim/push_ups/
+    - assets/anim/reverse_fly/
+    - assets/anim/reverse_lunges/
+    - assets/anim/romanian_deadlift/
+    - assets/anim/russian_twists/
+    - assets/anim/shoulder_press/
+    - assets/anim/shrugs/
+    - assets/anim/single_arm_row/
+    - assets/anim/squeeze_press/
+    - assets/anim/stretch1/
+    - assets/anim/stretch2/
+    - assets/anim/stretch3/
+    - assets/anim/stretch4/
+    - assets/anim/stretch5/
+    - assets/anim/stretch6/
+    - assets/anim/stretch7/
+    - assets/anim/triceps_kickback/
+  fonts:
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-400.ttf
+        - asset: assets/fonts/DMSans-700.ttf
+          weight: 700
+        - asset: assets/fonts/DMSans-800.ttf
+          weight: 800
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
